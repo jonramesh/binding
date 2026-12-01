@@ -170,7 +170,7 @@ dialog{
 			background-color: var(--color-bg);
 
 			display:flex;
-			gap:30px;
+			gap:4rem;
 			flex-direction:column;
 			justify-content:center;
 			align-items:center;
@@ -224,7 +224,7 @@ dialog{
 
 	}
 	.modal-content{
-		padding-block-end:10rem;
+		padding-block-end:1rem;
 		background-image: repeating-radial-gradient(
 			circle at 54% 74%,
 			color-mix(in srgb, var(--color-fg) 42%, transparent) 0 1px,
@@ -240,5 +240,24 @@ dialog{
 
 }
 
+#article-button{
 
+	padding-block:.5rem;
+	padding-inline:1rem;
+	color:rgb(25, 25, 30);
+	display: inline-flex;
+	text-shadow:none;
+	text-align: center;
+	justify-content: center;
+	align-items: center;
+	line-height: 100%;
+
+	font-size: 16px;
+	font-style: italic;
+	object-fit: contain;
+	font-family: Comic Sans MS;
+	text-transform: lowercase;
+	background-color:#BFF2C9;
+
+}
 

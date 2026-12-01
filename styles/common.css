@@ -83,12 +83,13 @@ body{
 			pointer-events:none;
 			mix-blend-mode:
 		overlay;
-		position:absolute;
+		position:fixed;
+		inset:0;
 		height:100%;
 		width:100%;
 		left:0;
 		top:0;
-		z-index: 1;
+		z-index: 300;
 	}
 	&:before{
 
@@ -111,6 +112,8 @@ body{
 	}
 
 }
+
+
 
 
 
@@ -479,4 +482,5 @@ background:rgb(25,25,30);
 }
 
 
-#original-article {gap:0px;}
+
+
