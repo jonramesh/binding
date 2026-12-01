@@ -63,6 +63,7 @@ h2{
 
 	text-align:center;
 	line-height:.9em;
+	text-shadow:none;
 }
 .grid{
 
@@ -260,4 +261,66 @@ dialog{
 	background-color:#BFF2C9;
 
 }
+
+#article-2-window{
+	background-color: #BFF2C9;
+.modal-content {
+	--mask: linear-gradient(rgb(0 0 0 / 0.5),rgb(0 0 0) 80%);
+	--stop1: 10%;
+	--stop2: 50%;
+
+
+	position: relative;
+	background: black;
+	filter: contrast(50);
+	mix-blend-mode: multiply;
+}
+
+.modal-content::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	background-image: radial-gradient(circle at center, white var(--stop1), transparent var(--stop2));
+
+	z-index:-1;
+	mask-image: var(--mask);
+	background-size: .5rem .5rem;
+	background-repeat: round;
+	background-position: center;
+
+}
+
+
+}
+
+
+#article-3-window{
+
+	background-color: #BFF2C9;
+.modal-content {
+	--mask: linear-gradient( to top,rgb(0 0 0/.55 ) ,rgb(0 0 0/.5) 70%);
+
+
+
+	position: relative;
+	background: black;
+	filter: contrast(50);
+	mix-blend-mode: multiply;
+}
+
+.modal-content::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	background-image: repeating-linear-gradient(45deg, transparent 0, white 6px, transparent 12px);
+	background-repeat: round;
+	background-position: center;
+	z-index:-1;
+	mask-image: var(--mask);
+
+}
+
+	}
+
+
 
