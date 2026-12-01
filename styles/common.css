@@ -166,6 +166,48 @@ padding-inline:.25em;
 
 }
 
+
+nav{
+	position:fixed;
+	bottom:0;
+	left:0;
+	right:0;
+
+	display:flex;
+	gap:.2rem;
+	padding:.2rem;
+	background-color:rgb(25,25,30);
+	border-block-start:var(--stroke) solid var(--base-color);
+	font-size:.6rem;
+	z-index:100;
+	text-shadow:none;
+	>div{
+
+		display:flex;
+
+	}
+	a,button{
+		padding-block:.1rem;
+		padding-inline:.4rem;
+		background:var(--base-color);
+		color:rgb(25,25,30);
+
+
+
+
+	}
+
+
+
+}
+
+
+
+
+
+
+
+
 h2{
 
 font-size:var(--size-h2)
@@ -245,40 +287,6 @@ header{
 
 }
 
-nav{
-	z-index:30;
-	grid-area:nav;
-	display:flex;
-	flex-direction:row;
-
-	>div{
-
-		padding:.25rem;
-		border-left: .2ex solid;
-		border-bottom: .2ex solid;
-		border-top: .2ex solid;
-		display:flex;
-		justify-content: center;
-		align-items:center;
-		flex: 1;
-		min-width:0;
-		>a{
-			font-size:.75rem;
-
-
-		}
-
-
-	}
-	>:nth-child(4){
-
-
-		border-right: .2ex solid;
-
-
-	}
-
-}
 
 
 
