@@ -6,41 +6,61 @@
 		<link href="styles/common.css" rel="stylesheet">
 		<link href="styles/start.css" rel="stylesheet">
 	</head>
-	<body>
+	<body class = "crt">
 
 		<main>
-			<section id = "intro" class="design">
-				<ol class = "icons">
+
+
+		<nav>
+						<div>
+						<a href ="../index.html">home</a>
+					</div>
+					<div>
+						<a href ="../direction 1/index.html">Direction 1</a>
+					</div>
+					<div>
+						<a href = "../direction 2/index.html">Direction 2</a>
+					</div>
+					<div>
+						<a href = "../direction 3/index.html">Direction 3</a>
+					</div>
+
+
+
+			</nav>
+
+			<section class = "grid" >
+				<ol >
 					<li>
-						<button comman = "show-modal" commandfor="article-1-window">
+						<button command = "show-modal" commandfor="article-1-window">
 							<span class = "icon"></span>
-							<span class = "name"></span>
+							<span class = "name">Brand States: Postmodern Power, Democratic Pluralism, and Design</span>
 
 					</li>
 
 					<li>
-						<button comman = "show-modal" commandfor="article-2-window">
+						<button command = "show-modal" commandfor="article-2-window">
 							<span class = "icon"></span>
-							<span class = "name"></span>
+							<span class = "name">Brand States: Postmodern Power,<br>Democratic Pluralism, and</br>  Design</span>
 
 					</li>
 
 					<li>
-						<button comman = "show-modal" commandfor="article-3-window">
+						<button command = "show-modal" commandfor="article-3-window">
 							<span class = "icon"></span>
-							<span class = "name"></span>
+							<span class = "name">Brand States: Postmodern Power, Democratic Pluralism, and Design</span>
 
 					</li>
 
 						<li>
-						<button comman = "show-modal" commandfor="introduction">
+						<button command = "show-modal" commandfor="introduction">
 							<span class = "icon"></span>
 							<span class = "name"></span>
 
 						</li>
 
 						<li>
-						<button comman = "show-modal" commandfor="colophon">
+						<button command = "show-modal" commandfor="colophon">
 							<span class = "icon"></span>
 							<span class = "name"></span>
 
@@ -49,52 +69,50 @@
 				</ol>
 
 
-			<dialog id="article-1-window">
-				<div class ="controls">
-					<button command = "close" commandfor = "article-1-window">x</button>
-				</div>
-				<div class = "window-content">
-					<h2>Direction 1</h2>
-					<a href = "direction 1/index/html">ope link</a>
-
-				</div>
-
-			</dialog>
-
-			<dialog id="article-3-window">
-				<div class ="controls">
-					<button command = "close" commandfor = "article-1-window">x</button>
-				</div>
-				<div class = "window-content">
-					<h2>Direction 1</h2>
-					<a href = "direction 1/index/html">ope link</a>
-
-				</div>
-
-			</dialog>
-
-
-			<dialog id="article-3-window">
-				<div class ="controls">
-					<button command = "close" commandfor = "article-1-window">x</button>
-				</div>
-				<div class = "window-content">
-					<h2>Direction 3</h2>
-					<a href = "direction 1/index/html">ope link</a>
-
-				</div>
-
-			</dialog>
-
-
-
-
-
-
-
-
 
 			</section>
+
+			<dialog id="article-1-window">
+				<div class ="modal-header">
+					<h4>Brand States: Postmodern Powe....</h4>
+					<button command = "close" commandfor = "article-1-window">x</button>
+				</div>
+				<div class = "modal-content">
+					<h2>Brand States: Postmodern Power, Democratic Pluralism, and Design</h2>
+<div style="display: inline-flex; text-align: center; justify-content: center; align-items: center; line-height: 100%; padding: 2.2px; font-size: 16px; font-style: italic; object-fit: contain; font-family: Comic Sans MS;  text-transform: lowercase;">I would give ANYTHING just to love you></div>
+				</div>
+
+			</dialog>
+
+			<dialog id="article-2-window">
+				<div class ="modal-header">
+					<h4>Brand States: Postmodern Powe....</h4>
+					<button command = "close" commandfor = "article-1-window">x</button>
+				</div>
+
+				<div class = "modal-content">
+					<h2>Direction 1</h2>
+					<a href = "direction 1/index/html">open link</a>
+
+				</div>
+
+
+			</dialog>
+
+
+			<dialog id="article-3-window">
+				<div class ="modal-header">
+					<h4>Brand States: Postmodern Powe....</h4>
+					<button command = "close" commandfor = "article-1-window">x</button>
+				</div>
+				<div class = "modal-content">
+					<h2>Direction 3</h2>
+					<p></p>
+					<div style="display: inline-flex; text-align: center; justify-content: center; align-items: center; line-height: 100%; padding: 7.7px; font-size: 13px; font-style: normal; font-family: Arial Black; font-weight: 800; color: rgb(125, 199, 174); text-shadow: rgb(125, 199, 174) 0px 1px 5px;"><input type="checkbox" style="transform:scale(1.3)"> 𓏲 ₊˚๑ ꒰ internet cloud ꒱ ໑‧₊˚.ꪆ</div>
+
+				</div>
+
+			</dialog>
 		</main>
 
 	</body>

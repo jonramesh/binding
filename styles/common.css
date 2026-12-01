@@ -176,7 +176,7 @@ nav{
 	display:flex;
 	gap:.2rem;
 	padding:.2rem;
-	background-color:rgb(25,25,30);
+	background-color:#BFF2C9;
 	border-block-start:var(--stroke) solid var(--base-color);
 	font-size:.6rem;
 	z-index:100;
@@ -191,6 +191,9 @@ nav{
 		padding-inline:.4rem;
 		background:var(--base-color);
 		color:rgb(25,25,30);
+		border-inline: 1.5px solid rgb(25,25,30);
+		border-bottom: 1px solid rgb(25,25,30);
+		border-top: 2px solid rgb(25,25,30);
 
 
 
