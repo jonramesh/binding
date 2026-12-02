@@ -1,11 +1,37 @@
-:root{
-
-	--base-color:#00f0ff;
-
-
+:root {
+	--color-fg: #4A8BB2;
+	--base-color: var(--color-fg);
 }
 
 
 
+#top {
+	background-color: var(--color-fg);
+}
+
+#top .header-content {
+	position: relative;
+	background: var(--color-bg);
+	color: var(--color-fg);
+
+
+}
+
+main::before {
+	content: '';
+	position: fixed;
+	inset: 0;
+
+	z-index: -1;
+    background:repeating-radial-gradient(circle at 54% 134%, var(--color-fg) 0 1px, transparent 1px 14px);
+
+	mask-image:linear-gradient(to bottom, transparent 0%, black 70%);
+	opacity:.35;
+}
+
+h1{
+
+	font-family: "Comic Sans Ms";
+}
 
 

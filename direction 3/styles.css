@@ -1,1 +1,38 @@
+:root {
+	--color-fg: #73CD5B;
+	--base-color: var(--color-fg);
+}
+
+#top{
+
+	background-color: var(--color-fg);
+}
+
+#top .header-content{
+	position: relative;
+	background: var(--color-bg);
+	color:var(--color-fg);
+
+
+}
+
+main::before {
+	content: '';
+	position: fixed;
+	inset: 0;
+
+	background-image: repeating-linear-gradient(45deg, transparent 0 5px, var(--color-fg) 5px 6px, transparent 6px 12px);
+	mask-image:linear-gradient(to bottom, rgb(0 0 0 /.35), black 100%);
+	background-repeat: round;
+	background-position: center;
+	z-index:-1;
+	opacity:.35;
+
+}
+
+
+
+
+
+
 

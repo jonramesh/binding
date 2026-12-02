@@ -1,0 +1,35 @@
+:root {
+	--color-fg: #F2A27E;
+	--base-color: var(--color-fg);
+}
+
+#top{
+	background-color: var(--base-color);
+}
+#top .header-content {
+
+
+
+	position: relative;
+	background: var(--color-bg);
+
+	color:var(--color-fg);
+}
+
+main::before{
+	content: '';
+	position: fixed;
+
+	inset: 0;
+	background: radial-gradient(circle at center, var(--color-fg) 20%, transparent 45%) 0 0 / .5rem .5rem;
+	background-size: .5rem .5rem;
+	background-repeat:round;
+	background-position:center;
+	z-index:-1;
+	mask-image: linear-gradient(to bottom, transparent 5%, black 90%);
+	opacity:.35;
+
+}
+
+
+
