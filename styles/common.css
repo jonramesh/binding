@@ -7,8 +7,10 @@
 --gutter-base:calc(var(--alley)/2);
 --size-h1:3.25rem;
 --size-h2:2rem;
+--color-fg: #BFF2C9;
+--color-bg: rgb(25, 25, 30);
 
---base-color:black;
+--base-color:var(--color-fg);;
 
 --stroke: 3px;
 --crt-red: rgb(218,49,49);
@@ -483,4 +485,133 @@ background:rgb(25,25,30);
 
 
 
+dialog{
+		position:fixed;
+		inset:0;
+		margin:auto;
 
+		inline-size:60%;
+
+		block-size:fit-content;
+		overflow-y:auto;
+
+		padding:0;
+		background-color:var(--color-bg);
+		color:var(--color-fg);
+
+		border:var(--border-width) solid var(--color-fg);
+
+
+
+
+		>.modal-title{
+
+
+			color:var(--color-bg);
+
+			padding-inline:var(--spacing-md);
+			padding-block-start:var(--spacing-md);
+
+			display:flex;
+			flex-direction:column;
+			align-items:center;
+			justify-content:center;
+
+		}
+
+		.modal-content{
+
+			padding-inline:var(--spacing-md);
+			padding-block:var(--spacing-md);
+			background-color: var(--color-bg);
+
+			display:flex;
+			gap:4rem;
+			flex-direction:column;
+			justify-content:center;
+			align-items:center;
+
+
+		}
+		.modal-header{
+			background-color:#BFF2C9;
+			color:var(--color-bg);
+			text-shadow:none;
+			display:flex;
+			justify-content:space-between;
+			gap:20px;
+
+			padding-block:.1em;
+
+		}
+
+
+		a{
+			display:inline-block;
+			padding-block:var(--spacing-xs);
+			padding-inline:var(--spacing-sm);
+			background-color:var(--color-chapter);
+			color:var(--color-bg);
+			border:var(--border-width) solid var(--color-fg);
+			font-size:var(--size-small);
+			text-shadow:none;
+			text-decoration: underline;
+
+
+		}
+		button{
+			background-color:var(--color-bg);
+			color:#BFF2C9;
+			padding-inline:.4em;
+
+		}
+
+
+
+	}
+
+
+#top{
+
+	padding-inline:0;
+	align-items: stretch;
+	border: var(--stroke) solid var(--color-fg);
+	background-color:var(--color-bg);
+	color: var(--color-fg);
+
+
+}
+
+.modal-header{
+
+	display:flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 20px;
+	padding-block:.1rem;
+	padding-inline: .5rem;
+	background-color:var(--color-fg);
+	text-shadow:none;
+
+
+
+}
+
+.modal-header  a{
+
+	background-color:var(--color-bg);
+	color: var(--color-fg);
+	padding-inline:.4rem;
+	text-decoration: none;
+
+}
+
+.header-content{
+
+	padding: var(--gutter-base);
+}
+
+.modal-header{
+
+	color:var(--color-bg);
+}
