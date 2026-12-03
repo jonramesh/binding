@@ -744,6 +744,20 @@ blockquote{
 }
 
 
+#original-article{
+	.content{
+		mark{
+			padding-inline:.2em;
+			background-color:var(--color-fg);
+			color:var(--color-bg);
+			text-shadow:none;
 
+		}
+
+	}
+
+
+
+}
 
 
