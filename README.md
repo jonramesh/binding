@@ -70,4 +70,6 @@ The readings are reproduced for study. All rights remain with the authors. See t
 - Justin McGuirk, e-flux journal #64, April 2015. [Honeywell, I'm Home! The Internet of Things and the New Domestic Landscape](https://www.e-flux.com/journal/64/60855/honeywell-i-m-home-the-internet-of-things-and-the-new-domestic-landscape/)
 - Andrew Blauvelt, Walker Art Center, December 2011. [Brand New Worlds: Corporate Makeovers and Dead Logos](https://walkerart.org/reader/brand-new-worlds-corporate-makeovers-and-dead/)
 
-The CRT effect is based on [Alec Lownes's CRT display post](https://aleclownes.com/2017/02/01/crt-display.html).
+- [a CRT screen effect](https://codepen.io/lbebber/pen/XJRdrV) by lbebber
+- [a polka-dot pattern](https://codepen.io/haiiiiiyun/pen/KKJvraL) by haiiiiiyun
+- [a fade with mask-image](https://codepen.io/brianmtreese/pen/RwEVZRY) by brianmtreese
