@@ -143,7 +143,10 @@ The text-shadow create a fake glow effect
 			mix-blend-mode:
 		overlay;
 		position:fixed;
-		inset:0;
+		top:0;
+		right:0;
+		bottom:0;
+		left:0;
 		height:100%;
 		width:100%;
 		left:0;
@@ -503,7 +506,10 @@ z-index: 1;
 
 .tab svg{
 	position:absolute;
-	inset:0;
+	top:0;
+	right:0;
+	bottom:0;
+	left:0;
 	width:100%;
 	height:100%;
 	z-index:-1;
@@ -872,7 +878,7 @@ footer{
 	.window-content{
 		flex:1;
 		position:relative;
-		isolation:isolate;
+		z-index:0;
 		display:flex;
 		flex-direction:column;
 		justify-content:flex-start;
@@ -882,24 +888,24 @@ footer{
 		background-color:var(--color-bg);
 		container-type:inline-size;
 	}
-
+	/* there was some issues where I wnated to doa. fade on the patterns becuase of how intense they where but the entire window would just fade so I use a before to achieve this without the text changing */
 	.window-content::before{
 		content:'';
 		position:absolute;
-		inset:0;
+		top:0;
+		right:0;
+		bottom:0;
+		left:0;
 		z-index:-1;
 		opacity:.35;
 	}
 	h2{
 		align-self:stretch;
-		font-size:var(--size-h2);
 		font-weight:400;
 		line-height:1.5cap;
 		text-wrap:balance;
-		text-align:start;
 		text-transform:uppercase;
 		letter-spacing:-0.02em;
-		text-shadow:inherit;
 
 	span{
 		display:block;
