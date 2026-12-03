@@ -107,7 +107,24 @@ body{
 
 }
 /*---------CRTTTT SCREEENNNN ----*/
-/* https://aleclownes.com/2017/02/01/crt-display.html*/
+/* https://aleclownes.com/2017/02/01/crt-display.html
+
+https://www.youtube.com/watch?v=dIUOWdwwZBw
+
+
+there is a crt screen on each page, it covers over the entire screen in order
+to give the effect of a crt/ old computer screen/
+
+on a more techinical level the Crt screen works by having a phosphor glass which is grey which
+glows once the lights from the RGB hit the screen.
+
+The text-shadow create a fake glow effect
+
+
+
+*/
+
+
 .crt{
 
 	background-color: var(--color-bg);
@@ -116,6 +133,7 @@ body{
 	rgba(255,0,255,0.5),
 	-1px -1px rgba(0,225,225,0.4);
 	position:relative;
+	/*Creates two boxes which are invisble which allows the two crt patterns to overlay onto each other/ Using the mix-blend-mode allows it to mix with the elemnts below it. */
 	&:before,
 	&:after{
 		content:"";
@@ -133,6 +151,7 @@ body{
 		z-index: 300;
 		opacity:.5;
 	}
+
 	&:before{
 
 		background:repeating-linear-gradient(
@@ -798,22 +817,30 @@ footer{
 }
 
 .window{
-
+	/* sets the default positions and allow for the cutomization fo the position*/
 	--i:0;
 	--x:0;
 	--y:0rem;
 	--w:60%;
 	--h:16rem;
 
+		/* put them in one section which allows us to move the around to recreate a messay screen*/
 
 	grid-area:1/1;
 	align-self:start;
 	justify-self:start;
+	/* had issues with the content making the window being bigger than it needs to be that so having it be able to be smaller than the content was the fix*/
+
 	min-inline-size:0;
 	position:relative;
+
+	/* Where the magic happens and allows the vairables to come into play where we can start to customzie the position*/
+
 	z-index:var(--i);
 	inline-size:var(--w);
 	min-block-size:var(--h);
+	/* the formula for this si the width of the stack subtracted by the width fo the window, It uses x to get a ratio of how much fo the space it should actuallly sue to push it from the left */
+
 	margin-inline-start:calc((100% - var(--w)) * var(--x));
 	margin-block-start:var(--y);
 

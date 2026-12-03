@@ -14,7 +14,7 @@
 	--color-modal-5: #BFF2C9;
 	--color-modal-6: #BFF2C9;
 
-	
+
 
 
 	--text-rg: 400;
@@ -67,10 +67,17 @@ strong{
 
 	.window{
 		&:nth-child(1){
+			/* sets the order of the stack*/
 			--i:4;
+			/* sets the x position of the stack using the margin*/
 			--x:.55;
+			/* sets the y position of the stack using the margin*/
+
 			--y: 13.5rem;
+			/* sets the width*/
+
 			--w:60%;
+			/* sets the height*/
 			--h:16rem;
 
 		}
