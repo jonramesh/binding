@@ -674,3 +674,13 @@ dialog{
 .content{
 	background: var(--color-bg);
 }
+
+
+.quote{
+	margin-block:calc(var(--quote-gap) + var(--stroke) + 1.5rem);
+	margin-inline:calc(var(--quote-gap) + var(--stroke));
+	padding:1.5rem;
+
+
+
+}
