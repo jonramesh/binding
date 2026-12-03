@@ -47,15 +47,15 @@ strong{
 			/* sets the order of the stack*/
 			--i:4;
 			/* sets the x position of the stack using the margin*/
-			--x:.55;
+			--x:.5;
 			/* sets the y position of the stack using the margin*/
 
 			--y: 13.5rem;
 			/* sets the width*/
 
-			--w:60%;
+			--w:74%;
 			/* sets the height*/
-			--h:16rem;
+			--h:22rem;
 
 		}
 		&:nth-child(2){
