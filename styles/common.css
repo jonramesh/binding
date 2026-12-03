@@ -640,6 +640,7 @@ dialog{
 	text-shadow:none;
 
 	h4{
+		min-inline-size:0;
 		white-space:nowrap;
 		overflow:hidden;
 	}
@@ -865,17 +866,107 @@ footer{
 		z-index:-1;
 		opacity:.35;
 	}
+	h2{
+		align-self:stretch;
+		font-size:var(--size-h2);
+		font-weight:400;
+		line-height:1.5cap;
+		text-wrap:balance;
+		text-align:start;
+		text-transform:uppercase;
+		letter-spacing:-0.02em;
+		text-shadow:inherit;
+
+	span{
+		display:block;
+		line-height:1.5cap;
+		}
+	.second{
+		text-align:end;
+		}
+	}
 
 
 
 
+	.window-content{
+		>a{
+			align-self:center;
+			display:inline-block;
+			padding-block:.1rem;
+			padding-inline:.4rem;
+			background-color:var(--color-fg);
+			color:var(--color-bg);
+			border-inline:1.5px solid var(--color-bg);
+			border-bottom:1px solid var(--color-bg);
+			border-top:2px solid var(--color-bg);
+			font-size:6rem;
+			text-shadow:none;
+			text-decoration:none;
+		}
+	}
 
 
 
+}
+
+#article-1-window{
+	--color-fg: #F2A27E;
+	--base-color: var(--color-fg);
+
+	h2{
+		font-family: "Blazium","Alte Haas Grotesk";
+		font-weight:400;
+
+		span{
+			font-size:clamp(1.4rem, 18cqi, 7rem);
+		}
+	}
+
+	.window-content::before{
+		background-image: radial-gradient(circle at center, var(--color-fg) 20%, transparent 45%);
+		background-size: .5rem .5rem;
+		background-repeat: round;
+		background-position: center;
+		mask-image: linear-gradient(to bottom, transparent 5%, black 90%);
+	}
+}
 
 
+#article-2-window{
+	--color-fg: #63A6D0;
+	--base-color: var(--color-fg);
 
+	h2{
+		font-family: "Guyana","Alte Haas Grotesk";
+		font-weight:700;
+		font-size:clamp(1.4rem, 10cqi, 3.85rem);
+	}
 
+	.window-content::before{
+		background: repeating-radial-gradient(circle at 54% 134%, var(--color-fg) 0 1px, transparent 1px 14px);
+		mask-image: linear-gradient(to bottom, transparent 0%, black 70%);
+	}
+}
 
+#article-3-window{
+	--color-fg: #73CD5B;
+	--base-color: var(--color-fg);
 
+	h2{
+		font-family: "GYS Pixels","Alte Haas Grotesk";
+		font-weight:600;
+		font-size:clamp(1.4rem, 9cqi, 3.15rem);
+
+		.small{
+			font-size:clamp(.5rem, 15cqi, 1.4rem);
+		}
+	}
+
+	.window-content::before{
+		background-image: repeating-linear-gradient(45deg, transparent 0 5px, var(--color-fg) 5px 6px, transparent 6px 12px);
+		background-repeat: round;
+		background-position: center;
+		mask-image: linear-gradient(to bottom, rgb(0 0 0 / .35), black 100%);
+	}
 }
