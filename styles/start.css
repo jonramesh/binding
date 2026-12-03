@@ -14,7 +14,7 @@
 	--color-modal-5: #BFF2C9;
 	--color-modal-6: #BFF2C9;
 
-	--font-family:var(--font-text);
+	
 
 
 	--text-rg: 400;
@@ -46,7 +46,7 @@ main{
 
 	position:relative;
 	overflow:hidden;
-	font-family:"Geist Pixel", monospace;
+	font-family:var(--font-text);
 
 
 

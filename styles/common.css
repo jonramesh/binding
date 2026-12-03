@@ -11,7 +11,7 @@
 --color-bg: rgb(25, 25, 30);
 
 --base-color:var(--color-fg);
---corner-corner:20px;
+--card-corner: 20px;
 
 --stroke: 3px;
 --crt-red: rgb(218,49,49);
@@ -21,7 +21,7 @@
 
 font-size:var(--font-size);
 line-height:var(--leading);
---font-text:"Giest Mono",monospace;
+--font-text:"Geist Mono",monospace;
 
 @media(width >= 35em){
 	--size-h2:2rem;
@@ -82,21 +82,17 @@ line-height:var(--leading);
 }
 
 @font-face{
-	font-family:"Giest Mono";
-	src: url("../fonts/geist-mono/GeistMono-Regular.ttf") format("turetype");
-	format:("truetype");
+	font-family:"Geist Mono";
+	src: url("../fonts/geist-mono/GeistMono-Regular.ttf") format("truetype");
 	font-weight:400;
 	font-style:normal;
-
 }
 
 @font-face{
-	font-family:"Giest Mono";
-	src: url("../fonts/geist-mono/GeistMono-Bold.ttf")
-	format("truetype");
+	font-family:"Geist Mono";
+	src: url("../fonts/geist-mono/GeistMono-Bold.ttf") format("truetype");
 	font-weight:700;
 	font-style:normal;
-
 }
 
 
@@ -135,6 +131,7 @@ body{
 		left:0;
 		top:0;
 		z-index: 300;
+		opacity:.5;
 	}
 	&:before{
 
@@ -194,7 +191,7 @@ main{
 }
 
 footer{
-	height:100vh;
+
 		width:100%;
 		background:transparent;
 }
@@ -207,7 +204,7 @@ line-height:1.5cap;
 font-family: "Alte Haas Grotesk";
 font-weight:400;
 text-wrap:balance;
-overflow-wrap:break-wrod
+overflow-wrap:break-word;
 
 
 
@@ -366,7 +363,7 @@ header{
 	display:inline-flex;
 	flex-direction:column;
 	max-width:100%;
-	background:var(--screen);
+
 	color:var(--base-color);
 	border:var(--stroke) solid var(--base-color);
 
@@ -439,7 +436,7 @@ Retrieved 2026-11-17, License - CC BY-SA 4.0
 
   --border-width: 1px;
   --peek: 80px;
-	display:contents;
+
 
 	@media(width <35em){
 		--peek: 56px;
@@ -472,10 +469,11 @@ Retrieved 2026-11-17, License - CC BY-SA 4.0
 .tab{
 
 position:absolute;
-bottom:calc(var(--card-corner)- var(--border-width));
+bottom:calc(var(--card-corner) - var(--border-width));
 width:25%;
 height: calc(var(--peek) - var(--card-corner));
 display: grid;
+place-items:center;
 color:var(--color-bg);
 z-index: 1;
 
@@ -484,7 +482,7 @@ z-index: 1;
 
 }
 
-svg{
+.tab svg{
 	position:absolute;
 	inset:0;
 	width:100%;
@@ -596,7 +594,7 @@ dialog{
 			display:inline-block;
 			padding-block:var(--spacing-xs);
 			padding-inline:var(--spacing-sm);
-			background-color:var(--color-chapter);
+
 			color:var(--color-bg);
 			border:var(--border-width) solid var(--color-fg);
 			font-size:var(--size-small);
@@ -681,6 +679,9 @@ dialog{
 	--ring: .75rem;
 
 	margin-block:2rem;
+	padding-block-start:0;
+	padding-inline:var(--stroke);
+	padding-block-end:var(--stroke);
 	background:var(--color-fg);
 	color:var(--color-bg);
 
@@ -695,24 +696,18 @@ dialog{
 		text-transform: uppercase;
 	}
 	blockquote{
+		display:flex;
+		flex-direction:column;
+		gap:1em;
 		padding:1.5rem;
 		border:var(--ring) solid var(--color-bg);
 
+		@media(width < 35em){
+			padding:1rem;
+		}
 	}
-
-	@media(width < 35em){
-		padding:1rem;
-	}
-
-
-
 }
 
-.quote-person{
-	display:block;
-	font-weight:70;
-	text-transform:uppercase;
-}
 
 .conversation{
 	text-transform:uppercase;
@@ -752,6 +747,8 @@ blockquote{
 			background-color:var(--color-fg);
 			color:var(--color-bg);
 			text-shadow:none;
+			-webkit-box-decoration-break:clone;
+			box-decoration-break:clone;
 
 		}
 
@@ -793,7 +790,7 @@ footer{
 .windows{
 
 	display:grid;
-	grid-template-columns:minmax(1, 1fr);
+	grid-template-columns:minmax(0, 1fr);
 	inline-size:min(100% , 60rem);
 	margin-inline:auto;
 
@@ -817,26 +814,26 @@ footer{
 	z-index:var(--i);
 	inline-size:var(--w);
 	min-block-size:var(--h);
-	margin-inline-start:calc((100% - var(--w) * var(--x)));
+	margin-inline-start:calc((100% - var(--w)) * var(--x));
 	margin-block-start:var(--y);
 
 
 	display:flex;
 	flex-direction:column;
-	background-color:var(--color-fg);
+	background-color:var(--color-bg);
 	color:var(--color-fg);
-	border:var(--stoke) solid var(--color-fg);
+	border:var(--stroke) solid var(--color-fg);
 	font-family:var(--font-text);
 	border-radius:0;
 
 	@media(width < 35em){
 		inline-size:86%;
-		margin-inline-start:calc(14%  var(--x));
+		margin-inline-start:calc(14% * var(--x));
 	}
 
 	&:target{ z-index:10;}
-	&:focus-width{ z-index:11;}
-	&:focus-width{ outline:none;}
+	&:focus-within{ z-index:11;}
+	&:focus{ outline:none;}
 
 
 	.window-x{
@@ -900,7 +897,7 @@ footer{
 			border-inline:1.5px solid var(--color-bg);
 			border-bottom:1px solid var(--color-bg);
 			border-top:2px solid var(--color-bg);
-			font-size:6rem;
+			font-size:.6rem;
 			text-shadow:none;
 			text-decoration:none;
 		}
