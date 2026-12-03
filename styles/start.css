@@ -90,6 +90,10 @@ strong{
 			--y:0rem;
 			--w:62%;
 			--h:16rem;
+			@media(width < 44em){
+				--x:5;
+
+			}
 
 		}
 
@@ -103,4 +107,39 @@ strong{
 
 
 
+}
+
+#introduction, #colophon{
+	>.window-content{
+		justify-content:center;
+		row-gap:var(--spacing-md);
+
+		>h2{
+			font-family:"Alte Haas Grotesk";
+			font-size:50rem;
+			text-align:center;
+
+		}
+
+		>p{
+			max-inline-size:60ch;
+			align-self:center;
+		}
+
+
+
+
+	}
+
+
+
+
+
+}
+
+
+#colophon{
+	>.window-content{
+		row-gap:var(--spacing-sm);
+	}
 }
