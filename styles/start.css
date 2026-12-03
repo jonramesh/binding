@@ -1,37 +1,14 @@
 
 
 :root {
-	--base-color: white;
+
 
 	--color-fg: white;
-	--color-bg: rgb(25, 25, 30);
-
-
-	--color-modal-1: white;
-	--color-modal-2: #BFF2C9;
-	--color-modal-3: #BFF2C9;
-	--color-modal-4: #BFF2C9;
-	--color-modal-5: #BFF2C9;
-	--color-modal-6: #BFF2C9;
-
-
-
-
-	--text-rg: 400;
-	--text-bd: 700;
-
-
-	--size-body: 1rem;
 	--size-h2: 2rem;
-	--size-small: calc(var(--size-body) * 0.75);
-
-	--spacing-xs: 0.5rem;
 	--spacing-sm: 1rem;
 	--spacing-md: 2rem;
 
-	--border-width: 0.125rem;
 
-	--color-backdrop: rgb(0 0 0 / 0.8);
 }
 
 main{

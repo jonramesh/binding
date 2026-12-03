@@ -20,7 +20,10 @@ main::before{
 	content: '';
 	position: fixed;
 
-	inset: 0;
+	top:0;
+	right:0;
+	bottom:0;
+	left:0;
 	background: radial-gradient(circle at center, var(--color-fg) 20%, transparent 45%) 0 0 / .5rem .5rem;
 	background-size: .5rem .5rem;
 	background-repeat:round;
@@ -38,25 +41,25 @@ h1{
 	font-weight:400;
 	text-transform:uppercase;
 	letter-spacing:-0.02em;
-
-}
-
-h1{
 	font-size:6rem;
+
 }
 
 
-	#first{
+
+
+
+#first{
 	font-size:clamp(2rem, 18vw,10rem);
 	text-align:left;
 
-	}
+}
 
-	#second{
-		font-size:clamp(2rem, 18vw,10rem);
-		text-align:right;
+#second{
+	font-size:clamp(2rem, 18vw,10rem);
+	text-align:right;
 
-	}
+}
 
 
 
