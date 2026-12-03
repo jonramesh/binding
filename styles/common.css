@@ -712,3 +712,38 @@ dialog{
 	font-weight:70;
 	text-transform:uppercase;
 }
+
+.conversation{
+	text-transform:uppercase;
+
+
+b,span{
+	display:block;
+
+	&::before{
+		content:">";
+		font-weight:400;
+		color:#443431;
+
+	}
+	}
+
+b{
+	font-weight:700;
+}
+
+span{
+	color:#443431;
+}
+blockquote{
+	gap:.75rem;
+}
+
+
+
+}
+
+
+
+
+
