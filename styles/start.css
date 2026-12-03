@@ -91,7 +91,7 @@ strong{
 			--w:62%;
 			--h:16rem;
 			@media(width < 44em){
-				--x:5;
+				--x:.5;
 
 			}
 

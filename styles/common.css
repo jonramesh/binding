@@ -97,11 +97,26 @@ line-height:var(--leading);
 	font-style:normal;
 }
 
+main::before{
+	content:'';
+	position:fixed;
+	top:0;
+	right:0;
+	bottom:0;
+	left:0;
+	z-index:-1;
+	background-image:url("../assets/dither-output.png");
+	background-size:cover;
+	background-repeat:no-repeat;
+	background-position:center;
+
+}
+
 
 
 
 body{
-	background:black;
+
 	background-color:var(--base-color);
 	font-family:var(--font-text);
 	color:var(--base-color);
@@ -729,7 +744,6 @@ dialog{
 		gap:var(--spacing-sm, 1rem);
 		padding:var(--gutter-base);
 		background-color:var(--color-bg);
-		container-type:inline-size;
 	}
 	/* there was some issues where I wnated to doa. fade on the patterns becuase of how intense they where but the entire window would just fade so I use a before to achieve this without the text changing */
 	.window-content::before{
@@ -797,7 +811,7 @@ dialog{
 				font-size:2rem;
 			}
 			@media(width >= 60em){
-				ont-size:3rem;
+				font-size:3rem;
 			}
 		}
 	}
