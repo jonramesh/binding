@@ -224,27 +224,15 @@ main{
 	font-family: var(--font-text);
 	font-weight:400;
 
-	>header{
-		grid-area:header;
-	}
+
 	#original-article{
-		grid-area:article;
 
 	}
 	>footer{
-		grid-area:footer;
+
 
 	}
 }
-
-footer{
-
-	width:100%;
-	background:transparent;
-}
-
-
-
 
 
 nav{
@@ -287,29 +275,8 @@ nav{
 }
 
 
-
-
-
-
-
-
-
-
-.heading-container{
-	border-bottom: var(--stroke) solid var(--base-color);
-	border-top: var(--stroke) solid var(--base-color);
-	display:flex;
-	align-items:center;
-	min-block-size: 4rlh;
-	margin-bottom: calc(var(--size-root) * (2.5px));
-
-
-
-}
-
-
 #original-article{
-
+	grid-area:article;
 	display:flex;
 	flex-direction:column;
 	gap:0;
@@ -510,46 +477,6 @@ nav{
 
 
 
-
-
-header{
-	padding-inline:var(--gutter-base);
-
-
-	#identifier{
-
-		display:flex;
-		flex-direction:column;
-
-
-
-	}
-
-
-}
-
-
-
-
-
-
-
-/* h1---------- styles */
-
-
-
-header{
-	display:flex;
-	flex-direction:column;
-	align-items:flex-start;
-
-
-}
-
-
-
-
-
 .window{
 	display:inline-flex;
 	flex-direction:column;
@@ -620,54 +547,6 @@ Posted by DustInComp, modified by community. See post 'Timeline' for change hist
 Retrieved 2026-11-17, License - CC BY-SA 4.0
 */
 
-.card {
-
-
-
-
-  --border-width: 1px;
-  --peek: 80px;
-
-
-	@media(width <35em){
-		--peek: 56px;
-	}
-
-}
-
-
-
-
-
-
-
-
-
-
-
-
-.content{
-
-	border: var(--border-width) solid var(--base-color);
-	border-top:none;
-	padding: 10px;
-	margin-bottom:2rem;
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 dialog{
 	position:fixed;
@@ -693,12 +572,9 @@ dialog{
 
 	>.modal-title{
 
-
 		color:var(--color-bg);
-
 		padding-inline:var(--spacing-md);
 		padding-block-start:var(--spacing-md);
-
 		display:flex;
 		flex-direction:column;
 		align-items:center;
@@ -774,16 +650,24 @@ dialog{
 
 
 }
+.modal-header{
+	display:flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 20px;
+	padding-block:.1rem;
+	padding-inline: .5rem;
+	background-color:var(--color-fg);
+	color:var(--color-bg);
+	text-shadow:none;
 
-
-.modal-header  a{
-
-	background-color:var(--color-bg);
-	color: var(--color-fg);
-	padding-inline:.4rem;
-	text-decoration: none;
-
+	> h4{
+		min-inline-size:0;
+		white-space:nowrap;
+		overflow:hidden;
+	}
 }
+
 
 .header-content{
 
@@ -791,72 +675,6 @@ dialog{
 }
 
 
-
-
-
-.quote{
-	--ring: .75rem;
-
-	margin-block:2rem;
-	padding-block-start:0;
-	padding-inline:var(--stroke);
-	padding-block-end:var(--stroke);
-	background:var(--color-fg);
-	color:var(--color-bg);
-
-	font-family:var(--font-text);
-	text-shadow:none;
-
-	@media(width < 35em){
-		--ring:.5rem;
-	}
-	figcaption{
-		padding:.5rem .75rem;
-		text-transform: uppercase;
-	}
-	blockquote{
-		display:flex;
-		flex-direction:column;
-		gap:1em;
-		padding:1.5rem;
-		border:var(--ring) solid var(--color-bg);
-
-		@media(width < 35em){
-			padding:1rem;
-		}
-	}
-}
-
-
-.conversation{
-	text-transform:uppercase;
-
-
-b,span{
-	display:block;
-
-	&::before{
-		content:">";
-		font-weight:400;
-		color:#443431;
-
-	}
-	}
-
-b{
-	font-weight:700;
-}
-
-span{
-	color:#443431;
-}
-blockquote{
-	gap:.75rem;
-}
-
-
-
-}
 
 
 
