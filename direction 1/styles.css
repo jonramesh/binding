@@ -31,7 +31,24 @@ main::before {
 
 h1{
 
-	font-family: "Comic Sans Ms";
+	font-family: "Guyana","Alta Haas Grostesk";
+	font-weight:700;
+	text-transform:uppercase;
+	letter-spacing:-0.02em;
+	font-size:clamp(2rem, 10vw,5.5rem);
+
 }
 
+
+	#first{
+
+	text-align:left;
+
+	}
+
+	#second{
+
+		text-align:right;
+
+	}
 

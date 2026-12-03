@@ -31,7 +31,19 @@ main::before {
 }
 
 
+h1{
 
+	font-family: "GYS Pixels","Alta Haas Grostesk";
+	font-weight:600;
+	text-transform:uppercase;
+	letter-spacing:-0.02em;
+	font-size:clamp(2rem, 9vw,4.5rem);
+}
+
+
+#small{
+	font-size:clamp(.5rem, 15vw,2rem);
+}
 
 
 
