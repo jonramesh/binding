@@ -104,9 +104,6 @@ strong{
 	}
 
 
-
-
-
 }
 
 #introduction, #colophon{
@@ -116,7 +113,13 @@ strong{
 
 		>h2{
 			font-family:"Alte Haas Grotesk";
-			font-size:50rem;
+			font-size:1.75rem;
+			@media(width >= 30em){
+				font-size:2.75rem;
+			}
+			@media(width >= 60em){
+				font-size:4rem;
+			}
 			text-align:center;
 
 		}
@@ -141,5 +144,14 @@ strong{
 #colophon{
 	>.window-content{
 		row-gap:var(--spacing-sm);
+	}
+	>h2{
+		font-size:1.5rem;
+			@media(width >= 30em){
+				font-size:2rem;
+			}
+			@media(width >= 60em){
+				font-size:3rem;
+			}
 	}
 }

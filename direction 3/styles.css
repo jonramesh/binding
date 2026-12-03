@@ -10,7 +10,7 @@
 
 #top .header-content{
 	position: relative;
-	background: var(--color-bg);
+	background-color: var(--color-bg);
 	color:var(--color-fg);
 
 
