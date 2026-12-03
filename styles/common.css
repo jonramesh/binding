@@ -761,3 +761,29 @@ blockquote{
 }
 
 
+footer{
+	padding-block-start:var(--gutter-base);
+
+	.window{
+		&:nth-child(1){
+
+			--i:1;
+			--x:0;
+			--y:3.5rem;
+			--w:62%;
+			--h:18rem;
+
+
+		}
+		&:nth-child(2){
+
+			--i:0;
+			--x:.95;
+			--y:0rem;
+			--w:58%;
+			--h:17rem;
+
+
+		}
+	}
+}
