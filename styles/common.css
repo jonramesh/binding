@@ -677,10 +677,38 @@ dialog{
 
 
 .quote{
-	margin-block:calc(var(--quote-gap) + var(--stroke) + 1.5rem);
-	margin-inline:calc(var(--quote-gap) + var(--stroke));
-	padding:1.5rem;
+	--ring: .75rem;
+
+	margin-block:2rem;
+	background:var(--color-fg);
+	color:var(--color-bg);
+
+	font-family:var(--font-text);
+	text-shadow:none;
+
+	@media(width < 35em){
+		--ring:.5rem;
+	}
+	figcaption{
+		padding:.5rem .75rem;
+		text-transform: uppercase;
+	}
+	blockquote{
+		padding:1.5rem;
+		border:var(--ring) solid var(--color-bg);
+
+	}
+
+	@media(width < 35em){
+		padding:1rem;
+	}
 
 
 
+}
+
+.quote-person{
+	display:block;
+	font-weight:70;
+	text-transform:uppercase;
 }
